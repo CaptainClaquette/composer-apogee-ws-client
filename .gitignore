@@ -2,4 +2,5 @@
 /.idea/
 /.vscode/
 /composer.lock
-/config.ini
+/config/config.ini
+/test/
