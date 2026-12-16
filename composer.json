@@ -1,0 +1,22 @@
+{
+  "name": "hakuryo/apogee-ws-client",
+  "description": "PHP client for Apogee SOAP web services",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "KEVIN DERE",
+      "email": "kevin.dere@univ-reims.fr"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "hakuryo\\ApogeeWSClient\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-soap": "*",
+    "hakuryo/config-parser": "^1.2"
+  }
+}
